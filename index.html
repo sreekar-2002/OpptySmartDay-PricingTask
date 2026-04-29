@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart DayLight + Pricing App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="daylight">
+        <h1 id="greeting">Loading...</h1>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <div id="timeProgress"></div>
+        </div>
+
+        <p id="timeText"></p>
+
+        <!-- 🔥 Manual Control (NEW) -->
+        <input type="range" id="timeSlider" min="0" max="100" value="0">
+    </section>
+
+
+    <section class="calculator">
+        <h2>Dynamic Pricing Calculator</h2>
+
+        <input type="number" id="subtotal" placeholder="Enter subtotal">
+
+        <p class="hint">🎯 10% discount if subtotal > ₹5000</p>
+
+        <!-- 🔥 Detailed Output -->
+        <div class="calc-box">
+            <p>Original: ₹<span id="original">0</span></p>
+            <p>Discount: ₹<span id="discount">0</span></p>
+            <h3>Total: ₹<span id="final">0</span></h3>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

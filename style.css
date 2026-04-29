@@ -1,0 +1,95 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  transition: 0.5s;
+  background-size: cover;
+  background-position: center;
+}
+
+/* DAY LIGHT */
+.daylight {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.daylight h1 {
+  font-size: 40px;
+}
+
+/* PROGRESS BAR */
+.progress-container {
+  width: 80%;
+  height: 12px;
+  background: rgba(255,255,255,0.3);
+  margin: 20px auto;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#timeProgress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  border-radius: 20px;
+}
+
+/* CALCULATOR */
+.calculator {
+  width: 320px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.calculator h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+.hint {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  background: orange;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+
+
+
+/* SLIDER */
+#timeSlider {
+  width: 60%;
+  margin-top: 15px;
+}
+
+/* CALCULATOR DETAILS */
+.calc-box {
+  margin-top: 15px;
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.calc-box p {
+  margin: 5px 0;
+}
